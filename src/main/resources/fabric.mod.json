@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "skyprofile",
+  "version": "${version}",
+  "name": "SkyProfile",
+  "description": "Hypixel SkyBlock 玩家查看器：/pvf <IGN> 查看背包、装备、宠物、技能和总身价。",
+  "authors": ["will"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.skyprofile.SkyProfileClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "~26.3",
+    "java": ">=25",
+    "fabric-api": "*"
+  }
+}
